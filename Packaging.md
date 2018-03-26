@@ -43,23 +43,23 @@ The packaging file is a JSON file with the following fields.
     </tr>
     <tr>
       <td>ProjectFile</td>
-      <td>Relative path and filename to the csproj file to build <em>(optional)</em><br>Default: com.{Organization:LowerSafe}.{Name:Safe}.csproj</td>
+      <td>Relative path and filename to the csproj file to build <em>(optional)</em><br><br>Default: com.{Organization:LowerSafe}.{Name:Safe}.csproj</td>
     </tr>
     <tr>
       <td>PluginPath</td>
-      <td>RockWeb relative path where the controls will be placed<br>Default: Plugins\com_{Organization:LowerSafe}\{Name:Safe}</td>
+      <td>RockWeb relative path where the controls will be placed<br><br>Default: Plugins\com_{Organization:LowerSafe}\{Name:Safe}</td>
     </tr>
     <tr>
       <td>ControlsPath</td>
-      <td>Relative path to the directory containing all the files to be copied to the {PluginPath} directory<br>Default: Controls</td>
+      <td>Relative path to the directory containing all the files to be copied to the {PluginPath} directory<br><br>Default: Controls</td>
     </tr>
     <tr>
       <td>ThemesPath</td>
-      <td>Relative path to the directory containing all the theme files to be copied to the RockWeb\Themes directory<br>Default: Themes</td>
+      <td>Relative path to the directory containing all the theme files to be copied to the RockWeb\Themes directory<br><br>Default: Themes</td>
     </tr>
     <tr>
       <td>WebhooksPath</td>
-      <td>Relative path to the directory containing all the webhook files to be copied to the RockWeb\Webhooks directory<br>Default: Webhooks</td>
+      <td>Relative path to the directory containing all the webhook files to be copied to the RockWeb\Webhooks directory<br><br>Default: Webhooks</td>
     </tr>
     <tr>
       <td>InstallSql</td>
