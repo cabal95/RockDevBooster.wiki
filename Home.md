@@ -15,7 +15,7 @@ This act of putting Rock back into the same state can take time, and that is tim
 
 To put it simply, using this you can roll a specific version of Rock with a single click of the mouse. Take a snapshot of a Rock instance, do some testing, and then roll it back in a matter of seconds.
 
-Read more about automated creation of [[Instances|Instances]].
+Read more about automated launching of Rock instances on [[Rock Launcher|RockLauncher]].
 
 # Packaging
 
