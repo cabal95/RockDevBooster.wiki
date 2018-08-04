@@ -1,6 +1,50 @@
 # Scripting
 
-You can now design scripts, in JavaScript, that let you automate tasks in RockDevBooster. More documentation is coming, but a good example is below. This script does the following:
+You can now design scripts, in JavaScript, that let you automate tasks in RockDevBooster.
+
+I still need to write up real documentation on the features available, but here is a quick list:
+
+## Global Variables
+
+* Template - Template Class reference.
+* Instance - Instance Class reference.
+* Log(message) - Logs a line of text to the RockDevBooster window.
+* LogProgress(message) - Logs a line of text without adding a new line (think "1%...", then replaced with "2%...", and so on).
+* Abort(message) - Aborts the script and displays the given message.
+
+## Template
+
+### Class Methods
+
+* All() - Get the names of all installed templates.
+* Exists(name) - Check if the named template exists.
+* Prompt(title) - Prompt the user to select a template (returns a Template instance).
+
+### Instance Methods
+
+* Deploy(instanceName, progressCallback) - Deploys a template as a new instance.
+
+## Instance
+### Class Methods
+
+* All() - Get the names of all installed instances.
+* Exists(name) - Check if the named instance exists.
+* Prompt(title) - Prompt the user to select a instance (returns an Instance instance).
+* Delete(name) - Delete the named instance.
+
+### Instance Methods
+
+* Start() - Starts the IIS Express process for the instance.
+* Stop() - Stops the IIS Express process.
+* InstallPlugin(pluginSpecFile, [verbose]) - Builds a rockplugin.json based plugin and installs it into the instance.
+* Warmup() - Requests the / page of the site to make sure Rock is warmed up.
+* ExecuteSqlStatement(sql) - Executes a non-select statement (such as DELETE).
+* ExecuteSqlScalar(sql) - Executes a select statement that returns a single row single value.
+* ExecuteSql(sql) - Executes a select statement that returns multiple rows and/or columns.
+
+## Example
+
+A quick example is below. This script does the following:
 
 1. Ask the user what Template to use for the process (for example, a beta version of Rock).
 2. Deploys the template as the `ScriptTest` instance.
