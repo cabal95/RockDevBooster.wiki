@@ -11,6 +11,7 @@ I still need to write up real documentation on the features available, but here 
 * Log(message) - Logs a line of text to the RockDevBooster window.
 * LogProgress(message) - Logs a line of text without adding a new line (think "1%...", then replaced with "2%...", and so on).
 * Abort(message) - Aborts the script and displays the given message.
+* Beep() - Plays the default system beep sound.
 
 ## Template
 
@@ -41,6 +42,7 @@ I still need to write up real documentation on the features available, but here 
 * ExecuteSqlStatement(sql) - Executes a non-select statement (such as DELETE).
 * ExecuteSqlScalar(sql) - Executes a select statement that returns a single row single value.
 * ExecuteSql(sql) - Executes a select statement that returns multiple rows and/or columns.
+* HasRecentMigrationExceptions(showExceptions) - Checks if any migration exceptions have been logged since the script started and optionally logs those errors to the console.
 
 ## Example
 
