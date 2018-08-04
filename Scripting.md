@@ -2,7 +2,7 @@
 
 You can now design scripts, in JavaScript, that let you automate tasks in RockDevBooster. More documentation is coming, but a good example is below. This script does the following:
 
-1. Ask the user what Template to use for the process.
+1. Ask the user what Template to use for the process (for example, a beta version of Rock).
 2. Deploys the template as the `ScriptTest` instance.
 3. Builds and installs 2 plugins
 4. Starts the instance
