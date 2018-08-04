@@ -15,6 +15,7 @@ var verbose = false;
 
 function GetInstance()
 {
+  // ITEM 1
   var template = Template.Prompt('Select a Template to build from');
   if (template == null) {
     Abort('Cancelled by user');
@@ -24,6 +25,7 @@ function GetInstance()
     Instance.Delete('ScriptTest');
   }
 
+  // ITEM 2
   Log('Deploying ' + template.Name + ' as ScriptTest');
   var instance = template.Deploy('ScriptTest', function (message) {
     LogProgress(message);
@@ -42,23 +44,29 @@ function InstallPlugin(instance, plugin)
   instance.InstallPlugin(pluginPath, verbose);
 }
 
+// ITEM 1 AND 2
 var instance = GetInstance();
 
+// ITEM 3
 InstallPlugin(instance, 'com.blueboxmoon.WatchdogMonitor');
 InstallPlugin(instance, 'com.blueboxmoon.ProjectManagement');
 
+// ITEM 4
 Log('Starting IIS');
 instance.Start();
 
+// ITEM 4
 Log('Warming up IIS');
 instance.Warmup();
 
+// ITEM 6
 var data = instance.ExecuteSql('SELECT * FROM [Person]');
 Log('Got ' + data.length + ' people');
 for (var i = 0; i < data.length; i++) {
   Log('Name: ' + data[i].FirstName + ' ' + data[i].LastName);
 }
 
-Log('');
+// ITEM 7
+Log('------------');
 Log('Instance ready. You are now free to test.');
 ```
