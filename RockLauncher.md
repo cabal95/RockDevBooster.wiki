@@ -18,6 +18,9 @@ the template can be deployed multiple times.
 
 ![GitHub Version](Images/GitHubVersionsScreen.png)
 
+You can now also build templates from GitHub branches as well as specific commits if you need
+to test a code change that has not been tagged for release yet.
+
 > Note: Each download is larger than 500MB, so expect it to take some time. Once the template
 > has been built the on-disk size is closer to 80MB as a template.
 
