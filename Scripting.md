@@ -39,6 +39,10 @@ I still need to write up real documentation on the features available, but here 
 * `Stop()` - Stops the IIS Express process.
 * `InstallPlugin(pluginSpecFile, [verbose])` - Builds a rockplugin.json based plugin and installs it into the instance.
 * `Warmup()` - Requests the / page of the site to make sure Rock is warmed up.
+* `CopyFile(src, dest, [verbose])` - Copies a file or directory into the RockWeb directory of the instance.
+* `DeleteFile(path, [verbose])` - Deletes the file or directory from the RockWeb directory of the instance.
+* `FileExists(path)` - Checks if the file exists inside the RockWeb directory.
+* `DirectoryExists(path)` - Checks if the directory exists inside the RockWeb directory.
 * `ExecuteSqlStatement(sql)` - Executes a non-select statement (such as DELETE).
 * `ExecuteSqlScalar(sql)` - Executes a select statement that returns a single row single value.
 * `ExecuteSql(sql)` - Executes a select statement that returns multiple rows and/or columns.
